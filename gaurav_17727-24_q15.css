@@ -1,0 +1,10 @@
+body { font-family: Arial; margin: 0; }
+.flex-container { display: flex; flex-wrap: wrap; }
+.area1 { background: #ffb86b; width: 100%; height: 100px; display: flex; align-items: center; justify-content: center; }
+.row { display: flex; width: 100%; }
+.area2 { background: #8ecae6; flex: 1; height: 150px; display: flex; align-items: center; justify-content: center; }
+.area3 { background: #6fd99a; flex: 1; height: 150px; display: flex; align-items: center; justify-content: center; }
+.row2 { display: flex; width: 100%; }
+.area4 { background: #e57373; flex: 1; height: 100px; display: flex; align-items: center; justify-content: center; }
+.area5 { background: #ddc85e; flex: 1; height: 100px; display: flex; align-items: center; justify-content: center; }
+.area6 { background: #a59be0; flex: 1; height: 100px; display: flex; align-items: center; justify-content: center; }

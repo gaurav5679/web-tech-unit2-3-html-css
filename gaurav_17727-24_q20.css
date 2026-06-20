@@ -1,0 +1,12 @@
+body { text-align: center; font-family: Arial; background: #f4f4f4; }
+.gallery { display: flex; flex-wrap: wrap; justify-content: center; gap: 15px; padding: 20px; }
+.item { text-align: center; }
+.item img {
+  width: 180px; height: 130px; object-fit: cover;
+  transition: transform 0.4s, filter 0.4s;
+}
+.zoomIn:hover img { transform: scale(1.2); }
+.fade:hover img { opacity: 0.5; }
+.blur:hover img { filter: blur(3px); }
+.zoomOut img { transform: scale(1.2); }
+.zoomOut:hover img { transform: scale(1); }

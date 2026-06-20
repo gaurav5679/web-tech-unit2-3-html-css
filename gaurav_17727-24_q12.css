@@ -1,0 +1,15 @@
+body { margin: 0; font-family: Arial; }
+.topbar {
+  background: #18506b; color: white;
+  padding: 10px 20px;
+  display: flex; justify-content: space-between; align-items: center;
+}
+.topbar a { color: white; text-decoration: none; margin-left: 15px; }
+.menu-btn { display: none; background: #333; color: white; border: none; padding: 5px 10px; }
+
+@media (max-width: 600px) {
+  .topbar .links { display: none; flex-direction: column; width: 100%; }
+  .topbar .links.show { display: flex; }
+  .menu-btn { display: block; }
+  .topbar { flex-wrap: wrap; }
+}

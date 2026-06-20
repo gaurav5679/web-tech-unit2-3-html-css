@@ -1,0 +1,7 @@
+* { box-sizing: border-box; margin: 0; }
+.header { background: #6a6a9a; color: white; padding: 20px; text-align: center; }
+.navbar { background: #999; padding: 10px; }
+.left { float: left; width: 25%; background: #a85c5c; height: 300px; }
+.content { float: left; width: 50%; background: #00aaff; height: 300px; }
+.right { float: left; width: 25%; background: #8c7cf0; height: 300px; }
+.footer { clear: both; background: gray; color: white; padding: 15px; text-align: center; }
